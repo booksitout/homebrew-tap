@@ -1,6 +1,6 @@
 cask "claude-pet-ant" do
-  version "0.1.25"
-  sha256 "84ddb17cd96ff5456cb8e4dd5fc648936f4fca8e4d50a7efd23bf976d7ebcb00"
+  version "0.1.26"
+  sha256 "74adc745b75941d9e35e1129abec46113064f0572336c515608efc270ebdb34e"
 
   url "https://github.com/booksitout/homebrew-tap/releases/download/claude-pet-ant-v#{version}/claude-pet-ant.dmg"
   name "Claude Pet Ant"
